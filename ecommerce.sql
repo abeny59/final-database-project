@@ -240,7 +240,7 @@ CREATE TABLE order_coupons (
     ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
--- Useful sample views and indexes (optional)
+-- Useful sample views and indexes 
 -- View: latest_orders (example of read-only view)
 CREATE VIEW vw_latest_orders AS
 SELECT o.order_id, o.order_number, o.customer_id, c.email AS customer_email, o.status, o.total_amount, o.created_at
@@ -251,5 +251,5 @@ ORDER BY o.created_at DESC;
 -- Index for searching products by name
 CREATE FULLTEXT INDEX ft_products_name_desc ON products(name, description);
 
--- Example triggers and constraints could be added (not required here)
 -- End of file
+
